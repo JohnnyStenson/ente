@@ -1,6 +1,6 @@
 module github.com/ente-io/museum
 
-go 1.20
+go 1.25.0
 
 require (
 	firebase.google.com/go v3.13.0+incompatible
@@ -36,8 +36,8 @@ require (
 	github.com/ulule/limiter/v3 v3.8.0
 	github.com/zsais/go-gin-prometheus v0.1.0
 	golang.org/x/crypto v0.17.0
-	golang.org/x/sync v0.1.0
-	golang.org/x/text v0.14.0
+	golang.org/x/sync v0.21.0
+	golang.org/x/text v0.39.0
 	google.golang.org/api v0.114.0
 	gopkg.in/natefinch/lumberjack.v2 v2.0.0
 )
